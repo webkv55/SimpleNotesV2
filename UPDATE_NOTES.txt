@@ -1,0 +1,15 @@
+NoteBook 1.1.0 implementation package
+Included: Room note storage; create/edit/delete; notebooks; tags; favorites; search; manual JSON export via Android share sheet; release APK workflow using configured GitHub Secrets.
+
+Stable applicationId: com.webkv.notebook
+versionCode: 2; versionName: 1.1.0
+
+Not included yet: Yandex Disk OAuth, attachment management, full WYSIWYG rich text editor, JSON import, automated UI/instrumentation tests. Do not treat this as a finished full Evernote replacement.
+
+Исправление экспорта JSON:
+- Добавлен AndroidX FileProvider в AndroidManifest.xml.
+- Добавлен app/src/main/res/xml/file_paths.xml с доступом только к cacheDir/backups/.
+- Экспортируемый JSON сохраняется в cacheDir/backups/.
+- Добавлена явная зависимость androidx.core:core.
+
+Ограничения этой версии сохраняются: импорт JSON, вложения, полноценный форматированный редактор и интеграция с Яндекс Диском ещё не реализованы. Перед выпуском необходима успешная сборка и проверка на устройстве.
